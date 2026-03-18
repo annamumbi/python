@@ -1,0 +1,18 @@
+#student information
+name=(input("Enter student name:"))
+marks=int(input("Enter student marks:"))
+age=int(input("Enter student age:"))
+#school placement
+if marks >= 350:
+   
+ print(name,"You are eligible to join a national school.")
+if marks>=300:
+ print(name, "you are placed in an exra county school.")
+if marks>=250:
+ print(name, "you are placed in a sub county school.")
+if age>=18:
+ print(name, "you are eligible to vote.")
+if age < 18: 
+    print(name, "You are not eligible to vote")
+
+

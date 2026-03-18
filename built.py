@@ -1,0 +1,13 @@
+numbers = range(1,34)
+largest = max(numbers)
+print("Largest number:", largest)
+smallest = min(numbers)
+print("Smallest number:", smallest)
+total = sum(numbers)
+print("Sum of all numbers:", total)
+ascending = sorted(numbers)
+descending = sorted(numbers, reverse=True)
+print("Sorted (ascending):", ascending)
+print("Sorted (descending):", descending)
+evens = [n for n in numbers if n % 2 == 0]
+print("Even numbers only:", evens)
